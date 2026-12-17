@@ -3,7 +3,7 @@ layout: post
 title: "Artificial Intelligence Among University Professors"
 excerpt: "Another semi-autobiographical accounting from a biological scientist perspective observing and describing academia as a distinct ecological habitat with a new invasive species - artificial intelligence."
 date: "July 16, 2026"
-categories: [Satire, Commentary]
+categories: [Humor, Commentary]
 ---
 
 ### Background

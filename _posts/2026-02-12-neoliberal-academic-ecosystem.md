@@ -3,7 +3,7 @@ layout: post
 title: "University Professors in the Neoliberal Academic Ecosystem"
 excerpt: "A semi-autobiographical accounting from a biological scientist perspective observing and describing academia as a distinct ecological habitat with university professors and PhD students as inhabiting species."
 date: "Jan 12, 2026"
-categories: [Satire, Commentary]
+categories: [Humor, Commentary]
 ---
 
 ### Background

@@ -3,7 +3,7 @@ layout: post
 title: "Women and pro-social labor in the neoliberal academic ecosystem"
 excerpt: "Another semi-autobiographical accounting from a biological scientist perspective observing and describing the status of women and stereotypically feminized pro-social labor in academia."
 date: "October 11, 2026"
-categories: [Satire, Commentary]
+categories: [Humor, Commentary]
 ---
 
 ### Background
